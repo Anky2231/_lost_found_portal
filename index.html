@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Lost & Found Portal</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1> Your Campus Lost & Found Portal</h1>
+    <h2>CHRIST UNIVERSITY</h2>
+
+    <nav>
+        <a href="#report">Report Item</a>
+        <a href="#search">Search Items</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="home">
+
+    <h2>Welcome</h2>
+
+    <p>
+        This portal helps students report
+        lost and found items on campus.
+    </p>
+
+</section>
+
+<section id="report">
+
+    <h2>Report Item</h2>
+
+    <form id="itemForm">
+
+        <input
+            type="text"
+            id="itemName"
+            placeholder="Item Name"
+            required>
+
+        <select id="itemType">
+
+            <option value="Lost">Lost</option>
+
+            <option value="Found">Found</option>
+
+        </select>
+
+        <input
+            type="text"
+            id="location"
+            placeholder="Location"
+            required>
+
+        <input
+            type="date"
+            id="date"
+            required>
+
+        <textarea
+            id="description"
+            placeholder="Description">
+        </textarea>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+</section>
+
+<section id="search">
+
+    <h2>Search Items</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by item name">
+
+    <div id="itemList"></div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+    Full Stack Development CIA-1B
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
